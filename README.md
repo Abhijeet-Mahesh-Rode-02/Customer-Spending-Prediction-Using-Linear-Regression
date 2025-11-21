@@ -1,2 +1,2 @@
 # Customer-Spending-Prediction-Using-Linear-Regression
-Built a linear regression model to predict customer spending using demographic and behavioral features, achieving an R² above 0.70. Performed data cleaning, outlier removal, feature encoding, and EDA, and executed a full ML workflow with training, evaluation, and coefficient interpretation.
+Built a Linear Regression model to predict customer spending using demographic and behavioral features. The notebook ("ML project.ipynb") includes data cleaning, outlier handling, feature encoding (ordinal + one-hot), exploratory data analysis, model training, evaluation (MAE, MSE, RMSE, R²), and interpretation of coefficients. Final model achieved R² > 0.70.
